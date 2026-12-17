@@ -1,4 +1,4 @@
-# Payquad AI Agent examples
+# PQ AI Agent examples
 
 Two SignalWire AI Agents, one per file:
 
